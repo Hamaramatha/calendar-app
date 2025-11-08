@@ -1,70 +1,93 @@
-# Getting Started with Create React App
+🗓️ Calendar App (2025–2026)
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A simple and modern calendar web app inspired by Google Calendar.
+Built using React, Tailwind CSS, and Day.js — with a clean, glassmorphic design and smooth navigation for years 2025 and 2026.
 
-## Available Scripts
+✨ Features
 
-In the project directory, you can run:
+View months between Jan 2025 – Dec 2026
 
-### `npm start`
+Next / Previous month navigation
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+🎯 Today button to jump back to the current month instantly
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+Modern frosted-glass UI with smooth transitions
 
-### `npm test`
+🎉 Events loaded from a static JSON file
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+💬 Event popup modal with details (title, time, duration)
 
-### `npm run build`
+. Handles overlapping or multiple events on the same day
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+. Responsive layout for all screen sizes
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+. Tech Stack
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+React JS (create-react-app)
 
-### `npm run eject`
+Tailwind CSS for styling
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+Day.js for date handling
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+JSON for event data
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+🗂️ Folder Structure
+src/
+ ├── components/
+ │    ├── Calendar.js
+ │    ├── CalendarHeader.js
+ │    ├── CalendarGrid.js
+ │    └── EventModal.js
+ ├── data/
+ │    └── events.json
+ ├── App.js
+ └── index.js
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+How to statrt- 
 
-## Learn More
+Clone or download the repository
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+Open the project folder in VS Code
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+Run the following commands:
 
-### Code Splitting
+npm install
+npm start
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
 
-### Analyzing the Bundle Size
+App runs on
+http://localhost:3000
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+Design Notes :
 
-### Making a Progressive Web App
+The layout takes inspiration from Google Calendar’s month view
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+Uses a frosted glass background for a modern look
 
-### Advanced Configuration
+Each event is color-coded automatically
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+The Today button is always visible near the month navigation arrows
 
-### Deployment
+🧾 Event Data
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+Events are stored in src/data/events.json and include a mix of:
 
-### `npm run build` fails to minify
+Indian national holidays
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+International days
+
+Personal & work reminders
+
+Example:
+
+{
+  "title": "Independence Day (India)",
+  "date": "2025-08-15",
+  "time": "00:00",
+  "duration": "Full Day"
+}
+
+
+Inspired by Google Calendar’s layout
+
+Built with using React and Tailwind

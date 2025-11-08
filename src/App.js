@@ -1,25 +1,19 @@
-import logo from './logo.svg';
-import './App.css';
+import Calendar from "./components/Calendar";
 
-function App() {
+/*
+  Simple app shell. gradient + center.
+  Nothing fancy here, just a container for the calendar component.
+*/
+export default function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div
+      className="min-h-screen flex items-center justify-center p-6"
+      style={{
+        background:
+          "linear-gradient(135deg, rgba(161,196,253,0.9) 0%, rgba(194,233,251,0.9) 100%)",
+      }}
+    >
+      <Calendar />
     </div>
   );
 }
-
-export default App;
